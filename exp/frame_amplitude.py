@@ -857,6 +857,8 @@ def getParticipant(cfg, ID=None, check_path=True):
     # store data in folder for task / exp no / participant:
     cfg['datadir'] = '../data/amplitude/exp_%d/%s/'%(cfg['expno'],cfg['ID'])
 
+    print(ID)
+
     # we need to seed the random number generator:
     random.seed('amplitude' + ID)
 
